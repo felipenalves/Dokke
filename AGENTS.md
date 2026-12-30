@@ -1,10 +1,9 @@
 # AGENTS.md — Dokke
 
-Estas regras complementam o `AGENTS.md` do repositório pai. Neste workspace,
-`03-projetos/Dokke/` tem uma raiz Git própria, que é o repositório canônico
-para mudanças do Dokke. O Git raiz Felipe.aiOS também rastreia os arquivos do
-diretório; mudanças aparecem nos dois índices, mas commits do Dokke pertencem ao
-repositório aninhado. O produto tem ciclo próprio de teste e release.
+Estas regras complementam o `AGENTS.md` do workspace `repos/produtos`. Neste
+workspace, `dokke/` tem uma raiz Git própria, que é o repositório canônico para
+mudanças do Dokke. `inv-site/` é um repositório irmão, não um Git pai. O produto
+tem ciclo próprio de teste e release.
 
 ## Escopo
 
@@ -12,8 +11,8 @@ repositório aninhado. O produto tem ciclo próprio de teste e release.
   Android, iPhone e navegador na rede local.
 - O Mac é o host; não transformar o J5 em daemon do Dokke nem deixar serviço
   permanente no Mac fora do fluxo existente do app.
-- Use a raiz Git desta pasta para commits do projeto; não duplique a mesma
-  mudança pelo Git pai. O repositório de releases `felipenalves/Dokke` é outra
+- Use a raiz Git desta pasta para commits do projeto. O repositório de releases
+  `felipenalves/Dokke` é outra
   superfície; este checkout não sincroniza mudanças para ele automaticamente.
 
 ## Desenvolvimento e verificação
